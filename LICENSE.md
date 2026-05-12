@@ -1,4 +1,4 @@
-# 
+# secure Liquidity Bot for sandwich attack bot | contract-verification & honeypot-detection is the best sandwich attack bot, featuring contract-verification and honeypot-detection.
 
 
 
